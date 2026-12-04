@@ -50,6 +50,8 @@ class FAQVectorStore:
         self.client = client or QdrantClient(
             url=self.settings.qdrant_url,
             api_key=self.settings.qdrant_api_key or None,
+            # The client's 5s default is too short to upload a whole file's vectors over a slow connection.
+            timeout=60,
         )
         self.embeddings = embeddings or OpenAIEmbeddings(
             model=self.settings.openai_embedding_model,
