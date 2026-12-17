@@ -31,7 +31,7 @@ Yes. I also work as a freelance developer and have worked on:
 
 # Have you worked on cloud cost optimisation?
 Yes, twice:
-- On a print-on-demand platform, I cut cloud costs from about $30k to about $2.4k a year (~92%) through performance, memory and infrastructure right-sizing.
+- On a print-on-demand platform, I cut cloud costs from about $30k to about $4.2k a year (~86%) through performance, memory and infrastructure right-sizing.
 - At AzrachIT, I cut AWS costs by about 55% (around $55k a year) by right-sizing EC2 instances and scaling load-balancer capacity down during low traffic, and mitigated DDoS attacks with AWS WAF.
 
 # What is your education?
