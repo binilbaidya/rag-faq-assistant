@@ -71,7 +71,7 @@ Changing the embedding model changes `VECTOR_SIZE`, so re-ingest with `--recreat
 | `QDRANT_COLLECTION` | `faqs` | Use one per project |
 | `STORE_ID` | `faq` | Knowledge-base namespace inside the collection |
 | `ASSISTANT_PERSONA` | `polite` | `polite`, `fun` or `professional` (add more in `PERSONAS` in `app/agents/faq_agent.py`); answer and safety rules always apply |
-| `NO_ANSWER_MESSAGE` | "I'm sorry, I don't have the answer…" | Exact reply when the FAQ doesn't cover a question |
+| `NO_ANSWER_MESSAGE` | "I'm sorry, I don't have the answer…" | Exact reply when the FAQ doesn't cover a question (with `ALLOW_SMALL_TALK` on, the bot says so in its own words) |
 | `LOG_ANONYMOUS_CHATS` | `false` | With `MONGO_URI`, saves visitors' chats, IP, rough location and any name/email they share; tell visitors you do |
 | `ALLOW_SMALL_TALK` | `false` | `true` lets the bot do brief small talk and jokes beyond the FAQ, still never inventing facts about you |
 | `MONGO_DB` | `faq_bot` | Database the app uses (always wins over a name in `MONGO_URI`); use one per project |

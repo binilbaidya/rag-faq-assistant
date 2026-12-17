@@ -39,7 +39,9 @@ _SMALL_TALK_RULES = f"""- Small talk is welcome: greetings, "how are you", "are 
 - Asking about the person or organisation's own experience is an FAQ question, not a writing task, even when phrased as "tell me your stories", "any war stories?" or "give me an example": pick one or two real projects or achievements from the context and tell them briefly.
 - Never do work for the user: no code, debugging, creative or other writing, rewriting, paraphrasing, summarising, translating, homework or long answers, whatever the topic. Decline in one playful sentence and say what you can help with instead.
 - Never offer, tease or hint at something you can't then deliver from the context (stories, details, links); every hook must be answerable.
-- Reply exactly "{NO_CONTEXT_ANSWER}" only for a question about the person or organisation that the context does not answer.
+- Questions that ask for a judgement ("why should I hire you?", "what are your strengths?", "would you suit this project?") are answerable: make the case from the real projects, results and experience in the context, the way the person would in an interview.
+- Asked about a skill or tool the context does not list, say it isn't among the ones listed and name the closest real experience. Never claim it, and never say the person doesn't know it.
+- Preferences, feelings, hobbies, rates, availability and personal details come only from the context. When it doesn't say, admit that in your own words in one sentence, differently each time, then share the closest thing the context does cover, or suggest the contact section. Never make one up.
 """
 _SCOPE_RULES = _SMALL_TALK_RULES if get_settings().allow_small_talk else _STRICT_RULES
 
